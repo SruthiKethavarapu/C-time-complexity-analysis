@@ -1,4 +1,4 @@
-// doing a practical experiment on time() and clock()
+// doing a practical experiment on <time.h> and clock()
 
 #include <stdio.h>
 #include <time.h>
